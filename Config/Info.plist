@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+	</array>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Seller Calc uses your location to measure business miles while you track a trip, including when the app is in the background.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Seller Calc uses your location to measure business miles while you track a trip, including when the app is in the background.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Seller Calc uses the camera to photograph your items and scan receipts.</string>
+</dict>
+</plist>
